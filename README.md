@@ -129,6 +129,7 @@ I am a Computer Science and Engineering (Artificial Intelligence) undergraduate 
 
 </div>
 
+---
 
 ## Coding Profiles
 
