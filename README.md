@@ -113,6 +113,7 @@ I am a Computer Science and Engineering (Artificial Intelligence) undergraduate 
 | **Deepfake Detection UI** | User interface for deepfake detection research. | [View Project](https://github.com/sharmapranjal99/Deepfake_Detection_UI) |
 | **StayScope** | Python and Jupyter Notebook project. | [View Project](https://github.com/sharmapranjal99/StayScope) |
 | **AgriInsight** | Python and Jupyter Notebook project. | [View Project](https://github.com/sharmapranjal99/AgriInsight) |
+| **ContextIQ AI** | Intelligent Knowledge and Retrieval Platform. | [View Project](https://github.com/sharmapranjal99/ContextIQ-AI) |
 
 ---
 
