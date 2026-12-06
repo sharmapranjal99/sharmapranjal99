@@ -25,6 +25,8 @@ I am a Computer Science and Engineering (Artificial Intelligence) undergraduate 
 - **CGPA:** 8.87
 - **Focus:** Artificial Intelligence, Full Stack Development and Cloud Computing
 
+---
+
 ## Technical Interests
 
 - Artificial Intelligence & Machine Learning
