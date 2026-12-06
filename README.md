@@ -108,12 +108,12 @@ I am a Computer Science and Engineering (Artificial Intelligence) undergraduate 
 
 | Project | Description | Repository |
 |:---|:---|:---:|
+| **ContextIQ AI** | Intelligent Knowledge and Retrieval Platform. | [View Project](https://github.com/sharmapranjal99/ContextIQ-AI) |
 | **AdaptLearn AI** | Agentic AI-powered adaptive learning platform featuring personalized curriculum, intelligent assessments, AI tutoring, RAG and reinforcement learning. | [View Project](https://github.com/sharmapranjal99/AdaptLearn-AI) |
 | **PeoplePulse** | AI-powered HR and employee performance management platform. | [View Project](https://github.com/sharmapranjal99/PeoplePulse) |
 | **Deepfake Detection UI** | User interface for deepfake detection research. | [View Project](https://github.com/sharmapranjal99/Deepfake_Detection_UI) |
 | **StayScope** | Python and Jupyter Notebook project. | [View Project](https://github.com/sharmapranjal99/StayScope) |
 | **AgriInsight** | Python and Jupyter Notebook project. | [View Project](https://github.com/sharmapranjal99/AgriInsight) |
-| **ContextIQ AI** | Intelligent Knowledge and Retrieval Platform. | [View Project](https://github.com/sharmapranjal99/ContextIQ-AI) |
 
 ---
 
