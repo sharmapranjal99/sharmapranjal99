@@ -129,15 +129,6 @@ I am a Computer Science and Engineering (Artificial Intelligence) undergraduate 
 
 </div>
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sharmapranjal99&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
----
 
 ## Coding Profiles
 
